@@ -1,8 +1,8 @@
 <?php
-define("HOST", "mysql.fatecss.com.br");
-define("USUARIO", "fatecss11");
-define("SENHA", "BynqedHikr");
-define("BANCO", "fatecss11");
+define("HOST", "");
+define("USUARIO", "");
+define("SENHA", "");
+define("BANCO", "");
 
 $mysqli = new mysqli(HOST, USUARIO, SENHA, BANCO);
 
