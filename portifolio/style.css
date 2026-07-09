@@ -1,0 +1,245 @@
+body {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, #FDF1F8, #c37ef5);
+    background-size: 60px 60px, 60px 60px, auto;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    zoom: 0.8; /* Encolhe o site para 80% do tamanho visual */
+    -moz-transform: scale(0.8); /* Alternativa para navegadores antigos que não aceitam a propriedade zoom */
+    -moz-transform-origin: top center;
+}
+
+.hero-section {
+    min-height: 520px;
+}
+
+.nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.floating-images {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.img-flutuante {
+    position: absolute;
+    opacity: 0.4;
+    width: 60px;
+    height: auto;
+    animation: flutuar 6s ease-in-out infinite;
+}
+
+.pos-1 { top: 15%; left: 6%; width: 80px; animation-delay: 0s; }
+.pos-2 { top: 1%; right: 10%; width: 80px; animation-delay: 1s; }
+.pos-3 { top: 40%; right: 12%; width: 80px; animation-duration: 5s; animation-delay: 2s; }
+.pos-4 { top: 60%; left: 10%; width: 80px; animation-delay: 1.5s; }
+.pos-5 { top: 85%; right: 5%; width: 80px; animation-delay: 0.5s; }
+.pos-6 { top: 95%; left: 10%; width: 80px; animation-delay: 2.5s; }
+
+@keyframes flutuar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+.text-color {
+    color: #f8f8fb;
+}
+
+.custom-border {
+    border-bottom: 2px solid #9900ff;
+}
+
+.skill-bar {
+    background-color: #9c40decf;
+    box-shadow: 10px 5px 10px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: -30px;
+}
+
+.skill-border {
+    border-right: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.card {
+    width: 100%;
+    max-width: 400px;
+    background-color: #9c40decf;
+    min-height: 350px;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card img.project-img {
+    aspect-ratio: 16 / 10;
+    height: auto;
+    min-height: 180px;
+    width: 100%;
+}
+
+.foto-perfil {
+    outline: 4px solid #9900ff;
+    max-width: min(100%, 400px);
+    width: 100%;
+}
+
+.contato-link {
+    color: #2b123a;
+    text-decoration: none;
+}
+
+.contato-img {
+    max-width: 60px;
+    max-height: 90px;
+    object-fit: contain;
+}
+
+.footer {
+    padding: 60px;
+}
+
+.admin-page {
+    color: #2b123a;
+}
+
+.admin-section {
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(153, 0, 255, 0.2);
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(43, 18, 58, 0.12);
+    margin-bottom: 28px;
+    padding: 24px;
+}
+
+.admin-section h2 {
+    margin-bottom: 18px;
+}
+
+.admin-list-item {
+    border-top: 1px solid rgba(43, 18, 58, 0.12);
+    padding-top: 16px;
+    margin-top: 16px;
+}
+
+.btn-admin {
+    background: #9900ff;
+    color: #fff;
+    border: 0;
+}
+
+.btn-admin:hover {
+    background: #7c00cf;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: auto;
+    }
+
+    .home-row {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding-top: 32px !important;
+        padding-bottom: 32px !important;
+    }
+
+    .home-row h1 {
+        font-size: 1.75rem;
+    }
+
+    .home-row .fs-1 {
+        font-size: 2rem !important;
+        line-height: 1.15;
+        display: block;
+    }
+
+    .foto-perfil {
+        max-width: 260px;
+    }
+
+    .img-flutuante {
+        width: 52px !important;
+        opacity: 0.25;
+    }
+
+    .pos-2 {
+        top: 5%;
+        right: 4%;
+    }
+
+    .pos-3 {
+        top: 44%;
+        right: 2%;
+    }
+
+    .pos-5,
+    .pos-6 {
+        top: auto;
+        bottom: 4%;
+    }
+
+    .skill-bar {
+        margin-top: 0;
+        padding: 18px 12px;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.24);
+    }
+
+    .skill-border {
+        border-right: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+        padding-bottom: 16px;
+    }
+
+    .skill-item h6 {
+        font-size: 1.15rem !important;
+    }
+
+    .footer {
+        padding: 32px 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .nav-menu {
+        gap: 8px !important;
+        font-size: 0.95rem !important;
+    }
+
+    .nav-menu .nav-link {
+        border-left: 0 !important;
+        padding-left: 0 !important;
+    }
+
+    #sobre,
+    #projetos,
+    #contato {
+        margin-top: 24px !important;
+        padding-top: 32px !important;
+        padding-bottom: 32px !important;
+    }
+
+    #sobre p.fs-4 {
+        font-size: 1.05rem !important;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+
+    .card img.project-img {
+        min-height: 160px;
+    }
+}
